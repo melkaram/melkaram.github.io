@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html, body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+
+  background-image: url("assets/fundo.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+header {
+    background: rgba(230, 88, 150, 0.3); 
+    backdrop-filter: blur(10px); 
+    padding: 30px;
+    text-align: center;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+nav {
+    margin-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color:#8b548886;
+    padding: 20px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 900;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+
+.projetos {
+    text-align: center;
+    padding: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+.card {
+    width: 250px;
+    padding: 20px;
+    
+    background:#DACC89;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card a {
+    text-decoration: none;
+    background: #e65896;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+}
